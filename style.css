@@ -739,3 +739,33 @@ button, input {
         letter-spacing: -1.2px;
     }
 }
+
+
+/* AJUSTE DEFINITIVO DE JERARQUIA: LOGO COMO FOCO PRINCIPAL */
+.hero-brand {
+    margin-bottom: 18px !important;
+}
+
+.hero-brand-logo {
+    width: clamp(280px, 34vw, 410px) !important;
+    height: auto;
+}
+
+.hero h1 {
+    font-size: clamp(30px, 3.2vw, 42px) !important;
+    line-height: 1.14 !important;
+    letter-spacing: -1.1px !important;
+    font-weight: 600 !important;
+}
+
+@media (max-width: 700px) {
+    .hero-brand-logo {
+        width: clamp(230px, 68vw, 310px) !important;
+    }
+
+    .hero h1 {
+        font-size: clamp(27px, 7.2vw, 34px) !important;
+        line-height: 1.16 !important;
+        letter-spacing: -0.7px !important;
+    }
+}
