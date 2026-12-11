@@ -696,3 +696,19 @@ button, input {
         animation-duration: 0.01ms !important;
     }
 }
+
+
+/* LOGO PRINCIPAL SYNERGIA */
+.hero-brand {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.hero-brand-logo {
+    display: block;
+    width: clamp(210px, 27vw, 320px);
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+}
