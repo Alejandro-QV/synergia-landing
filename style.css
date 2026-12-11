@@ -1,13 +1,20 @@
 
 
 :root {
-    --green: #80d6a6;
-    --green-light: #b0edc7;
-    --background: #091711;
-    --surface: #11251b;
-    --text: #f5f8f5;
-    --muted: #a8b9ad;
-    --border: rgba(255,255,255,0.10);
+    --blue: #184194;
+    --turquoise: #4ABCC3;
+    --yellow: #FCBF0A;
+    --night: #0B2A66;
+    --sky: #E3F0FB;
+    --turquoise-light: #BFE8EB;
+    --cream: #FFF3CC;
+    --green: var(--turquoise);
+    --green-light: var(--turquoise-light);
+    --background: var(--night);
+    --surface: var(--blue);
+    --text: var(--sky);
+    --muted: var(--turquoise-light);
+    --border: rgba(227,240,251,0.16);
 }
 
 * {
@@ -69,7 +76,7 @@ button, input {
     width: 36px;
     height: 36px;
     background: var(--green);
-    color: #0b1c12;
+    color: #0B2A66;
     border-radius: 11px;
     font-size: 22px;
 }
@@ -78,7 +85,7 @@ button, input {
     display: flex;
     align-items: center;
     gap: 35px;
-    color: #e0e9e2;
+    color: #E3F0FB;
     font-size: 14px;
 }
 
@@ -94,7 +101,7 @@ button, input {
     border: 1px solid var(--green);
     border-radius: 30px;
     padding: 12px 22px;
-    color: var(--green-light);
+    color: var(--yellow);
     font-size: 13px;
     font-weight: 700;
     transition: 0.3s;
@@ -102,7 +109,7 @@ button, input {
 
 .nav-button:hover {
     background: var(--green);
-    color: #0b1c12;
+    color: #0B2A66;
 }
 
 .menu-toggle {
@@ -122,7 +129,7 @@ button, input {
     display: flex;
     align-items: center;
     overflow: hidden;
-    background: #14251b;
+    background: #184194;
 }
 
 .hero-video {
@@ -144,8 +151,8 @@ button, input {
     z-index: 1;
     pointer-events: none;
     background:
-        linear-gradient(90deg, rgba(4,17,10,0.78) 0%, rgba(4,17,10,0.48) 55%, rgba(4,17,10,0.15) 100%),
-        linear-gradient(0deg, #091711 0%, transparent 35%, rgba(0,0,0,0.2) 100%);
+        linear-gradient(90deg, rgba(11,42,102,0.82) 0%, rgba(11,42,102,0.55) 55%, rgba(11,42,102,0.18) 100%),
+        linear-gradient(0deg, #0B2A66 0%, transparent 35%, rgba(0,0,0,0.2) 100%);
 }
 
 .hero-content {
@@ -198,7 +205,7 @@ button, input {
 .hero-description {
     max-width: 540px;
     margin-top: 25px;
-    color: #e0e9e2;
+    color: #E3F0FB;
     font-size: 17px;
     line-height: 1.9;
 }
@@ -219,8 +226,8 @@ button, input {
     padding: 16px 25px;
     border: none;
     border-radius: 8px;
-    background: var(--green);
-    color: #102219;
+    background: var(--yellow);
+    color: var(--night);
     font-size: 14px;
     font-weight: 800;
     cursor: pointer;
@@ -228,9 +235,9 @@ button, input {
 }
 
 .primary-button:hover {
-    background: var(--green-light);
+    background: var(--cream);
     transform: translateY(-3px);
-    box-shadow: 0 10px 30px rgba(128,214,166,0.2);
+    box-shadow: 0 10px 30px rgba(252,191,10,0.22);
 }
 
 .primary-button span {
@@ -239,19 +246,19 @@ button, input {
 
 .secondary-button {
     padding: 15px 24px;
-    border: 1px solid rgba(255,255,255,0.5);
+    border: 1px solid rgba(227,240,251,0.55);
     border-radius: 8px;
     font-size: 14px;
     transition: 0.3s;
 }
 
 .secondary-button:hover {
-    background: rgba(255,255,255,0.13);
+    background: rgba(227,240,251,0.16);
 }
 
 .hero-note {
     margin-top: 42px;
-    color: #d0ddd3;
+    color: #BFE8EB;
     font-size: 12px;
 }
 
@@ -311,7 +318,7 @@ button, input {
 }
 
 .benefits {
-    background: linear-gradient(180deg, #0b1a12, #102319);
+    background: linear-gradient(180deg, #184194, #184194);
 }
 
 .section-heading {
@@ -335,7 +342,7 @@ button, input {
     min-height: 270px;
     position: relative;
     padding: 28px 23px;
-    background: rgba(255,255,255,0.035);
+    background: rgba(227,240,251,0.06);
     border: 1px solid var(--border);
     border-radius: 14px;
     transition: 0.35s;
@@ -344,8 +351,8 @@ button, input {
 
 .benefit-card:hover {
     transform: translateY(-8px);
-    border-color: rgba(128,214,166,0.6);
-    background: rgba(128,214,166,0.07);
+    border-color: rgba(74,188,195,0.7);
+    background: rgba(74,188,195,0.10);
 }
 
 .benefit-icon {
@@ -372,7 +379,7 @@ button, input {
     font-family: 'Outfit', sans-serif;
     font-size: 37px;
     font-weight: 800;
-    color: rgba(128,214,166,0.12);
+    color: rgba(74,188,195,0.14);
 }
 
 .streak-section {
@@ -404,20 +411,20 @@ button, input {
     border: 1px solid var(--border);
     border-radius: 22px;
     background:
-        radial-gradient(circle, rgba(128,214,166,0.12), transparent 65%),
-        #11251b;
+        radial-gradient(circle, rgba(74,188,195,0.14), transparent 65%),
+        #184194;
 }
 
 .streak-circle {
     width: 230px;
     height: 230px;
     border-radius: 50%;
-    border: 2px solid rgba(128,214,166,0.55);
+    border: 2px solid rgba(74,188,195,0.65);
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    box-shadow: 0 0 50px rgba(128,214,166,0.10);
+    box-shadow: 0 0 50px rgba(74,188,195,0.12);
 }
 
 .fire {
@@ -447,8 +454,8 @@ button, input {
 
 .register-section {
     background:
-        radial-gradient(ellipse at 50% 0%, rgba(128,214,166,0.12), transparent 60%),
-        #0d1e14;
+        radial-gradient(ellipse at 50% 0%, rgba(74,188,195,0.14), transparent 60%),
+        #0B2A66;
     text-align: center;
 }
 
@@ -474,7 +481,7 @@ button, input {
     padding: 30px;
     border: 1px solid var(--border);
     border-radius: 16px;
-    background: rgba(255,255,255,0.035);
+    background: rgba(227,240,251,0.06);
 }
 
 .form-group {
@@ -493,19 +500,19 @@ button, input {
     padding: 15px 16px;
     color: white;
     background: rgba(0,0,0,0.20);
-    border: 1px solid rgba(255,255,255,0.15);
+    border: 1px solid rgba(227,240,251,0.22);
     border-radius: 8px;
     outline: none;
     transition: 0.3s;
 }
 
 .form-group input::placeholder {
-    color: #819187;
+    color: #BFE8EB;
 }
 
 .form-group input:focus {
     border-color: var(--green);
-    box-shadow: 0 0 0 3px rgba(128,214,166,0.10);
+    box-shadow: 0 0 0 3px rgba(74,188,195,0.12);
 }
 
 .privacy-check {
@@ -539,7 +546,7 @@ button, input {
 .form-message.success {
     display: block;
     color: var(--green-light);
-    background: rgba(128,214,166,0.10);
+    background: rgba(74,188,195,0.12);
 }
 
 .form-message.error {
@@ -598,7 +605,7 @@ button, input {
         left: 0;
         width: 100%;
         padding: 25px;
-        background: #0c1c13;
+        background: #0B2A66;
         flex-direction: column;
         align-items: flex-start;
         gap: 22px;
@@ -638,8 +645,8 @@ button, input {
 
     .hero-overlay {
         background:
-            linear-gradient(90deg, rgba(4,17,10,0.78), rgba(4,17,10,0.38)),
-            linear-gradient(0deg, #091711 0%, transparent 65%);
+            linear-gradient(90deg, rgba(11,42,102,0.82), rgba(4,17,10,0.38)),
+            linear-gradient(0deg, #0B2A66 0%, transparent 65%);
     }
 
     .section {
