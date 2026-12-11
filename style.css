@@ -987,41 +987,43 @@ button, input {
     z-index: 1;
 }
 
-/* 04: anillos amplios en las esquinas, sin interferir con el formulario */
+/* 04: curvas circulares visibles que enmarcan el registro */
 .register-section::before {
     content: "";
     position: absolute;
     z-index: 0;
-    width: 700px;
-    height: 700px;
-    top: -440px;
-    left: -390px;
+    width: 820px;
+    height: 820px;
+    top: -300px;
+    left: -300px;
     border-radius: 50%;
     pointer-events: none;
     background: repeating-radial-gradient(
         circle,
-        transparent 0 25px,
-        rgba(74,188,195,0.19) 26px 27px,
-        transparent 28px 44px
+        transparent 0 27px,
+        rgba(74,188,195,0.34) 28px 30px,
+        transparent 31px 48px
     );
+    opacity: .95;
 }
 
 .register-section::after {
     content: "";
     position: absolute;
     z-index: 0;
-    width: 650px;
-    height: 650px;
-    right: -390px;
-    bottom: -440px;
+    width: 780px;
+    height: 780px;
+    right: -285px;
+    bottom: -320px;
     border-radius: 50%;
     pointer-events: none;
     background: repeating-radial-gradient(
         circle,
-        transparent 0 24px,
-        rgba(252,191,10,0.14) 25px 26px,
-        transparent 27px 43px
+        transparent 0 25px,
+        rgba(252,191,10,0.25) 26px 28px,
+        transparent 29px 46px
     );
+    opacity: .95;
 }
 
 @media (max-width: 700px) {
@@ -1048,16 +1050,16 @@ button, input {
     }
 
     .register-section::before {
-        width: 440px;
-        height: 440px;
-        top: -300px;
+        width: 520px;
+        height: 520px;
+        top: -190px;
         left: -300px;
     }
 
     .register-section::after {
-        width: 420px;
-        height: 420px;
-        right: -300px;
-        bottom: -300px;
+        width: 500px;
+        height: 500px;
+        right: -310px;
+        bottom: -210px;
     }
 }
