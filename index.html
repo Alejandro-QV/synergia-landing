@@ -176,8 +176,8 @@
                 </h2>
 
                 <p>
-                    Regístrate para conocer Synergia y comenzar a integrar
-                    movimiento, alimentación equilibrada y descanso en tu rutina.
+                    Conoce Synergia y comienza a integrar movimiento,
+                    alimentación equilibrada y descanso en tu rutina.
                     Sus funciones esenciales serán gratuitas.
                 </p>
 
@@ -203,6 +203,44 @@
                             name="email"
                             placeholder="nombre@correo.com"
                             autocomplete="email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="university">Universidad</label>
+                        <input
+                            type="text"
+                            id="university"
+                            name="university"
+                            placeholder="Escribe tu universidad"
+                            autocomplete="organization"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="age">Edad</label>
+                        <input
+                            type="number"
+                            id="age"
+                            name="age"
+                            placeholder="Ingresa tu edad"
+                            min="17"
+                            max="25"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cycle">Ciclo académico</label>
+                        <input
+                            type="number"
+                            id="cycle"
+                            name="cycle"
+                            placeholder="Ej. 6"
+                            min="1"
+                            max="20"
                             required
                         >
                     </div>
