@@ -769,3 +769,90 @@ button, input {
         letter-spacing: -0.7px !important;
     }
 }
+
+
+/* CABECERA DE PORTADA: LOGO ARRIBA A LA IZQUIERDA Y ACCESO ARRIBA A LA DERECHA */
+.hero-topbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 22px 28px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    z-index: 5;
+    pointer-events: none;
+}
+
+.hero-corner-brand,
+.login-button {
+    pointer-events: auto;
+}
+
+.hero-corner-brand {
+    display: inline-flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.hero-corner-logo {
+    display: block;
+    width: clamp(145px, 17vw, 220px);
+    height: auto;
+    object-fit: contain;
+}
+
+.login-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 23px;
+    border: 1.5px solid #FCBF0A;
+    border-radius: 8px;
+    background: #FCBF0A;
+    color: #0B2A66;
+    font-size: 14px;
+    font-weight: 800;
+    box-shadow: 0 5px 20px rgba(11,42,102,0.18);
+    transition: transform .25s ease, background .25s ease;
+}
+
+.login-button:hover {
+    background: #FFF3CC;
+    transform: translateY(-2px);
+}
+
+/* Se recupera el titular grande solicitado */
+.hero h1 {
+    font-size: clamp(48px, 6.4vw, 82px) !important;
+    line-height: 1.08 !important;
+    letter-spacing: -2.5px !important;
+    font-weight: 700 !important;
+}
+
+@media (max-width: 700px) {
+    .hero-topbar {
+        padding: 16px 16px;
+        align-items: flex-start;
+    }
+
+    .hero-corner-logo {
+        width: clamp(112px, 31vw, 155px);
+    }
+
+    .login-button {
+        padding: 10px 14px;
+        font-size: 12px;
+    }
+
+    .hero-content {
+        padding-top: 105px;
+    }
+
+    .hero h1 {
+        font-size: clamp(43px, 11vw, 62px) !important;
+        line-height: 1.08 !important;
+        letter-spacing: -1.8px !important;
+    }
+}
