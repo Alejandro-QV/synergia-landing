@@ -1,25 +1,5 @@
 
 
-const menuToggle = document.getElementById("menuToggle");
-const navLinks = document.querySelector(".nav-links");
-const heroVideo = document.getElementById("heroVideo");
-
-menuToggle.addEventListener("click", () => {
-    navLinks.classList.toggle("active");
-
-    menuToggle.textContent = navLinks.classList.contains("active")
-        ? "✕"
-        : "☰";
-});
-
-document.querySelectorAll(".nav-links a").forEach(link => {
-    link.addEventListener("click", () => {
-        navLinks.classList.remove("active");
-        menuToggle.textContent = "☰";
-    });
-});
-
-
 // REPRODUCCIÓN DEL VIDEO DE FONDO
 if (heroVideo) {
     heroVideo.muted = true;
