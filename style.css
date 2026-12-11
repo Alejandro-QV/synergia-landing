@@ -1076,18 +1076,20 @@ button, input {
 }
 
 
-/* 04: fondo abstracto ligero con curvas fluidas y espacio para el formulario */
+
+
+/* 04: curvas continuas, sin extremos sueltos dentro del fondo */
 .register-section {
     background-color: #0B2A66;
     background-image:
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 900' preserveAspectRatio='xMidYMid slice'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%234ABCC3' stop-opacity='.20'/%3E%3Cstop offset='1' stop-color='%234ABCC3' stop-opacity='0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M900 -60 C1010 80 1080 110 1190 55 S1360 -5 1500 110 L1500 250 C1360 145 1280 210 1170 245 S990 220 900 100Z' fill='url(%23g)' opacity='.45'/%3E%3Cg fill='none' stroke='%23BFE8EB' stroke-width='2.2' opacity='.22'%3E%3Cpath d='M850 -35 C970 115 1080 150 1200 88 S1380 30 1490 150'/%3E%3Cpath d='M820 -5 C950 150 1075 190 1210 125 S1385 75 1505 190'/%3E%3Cpath d='M790 25 C930 185 1070 230 1220 165 S1390 120 1515 230'/%3E%3C/g%3E%3Cpath d='M-80 720 C90 600 180 620 300 735 S520 900 680 810' fill='none' stroke='%234ABCC3' stroke-width='34' stroke-linecap='round' opacity='.10'/%3E%3Cg fill='none' stroke='%23BFE8EB' stroke-width='2' opacity='.20'%3E%3Cpath d='M-80 680 C90 560 190 585 315 700 S525 855 690 765'/%3E%3Cpath d='M-80 715 C90 595 190 620 315 735 S525 890 690 800'/%3E%3Cpath d='M-80 750 C90 630 190 655 315 770 S525 925 690 835'/%3E%3C/g%3E%3C/svg%3E"),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 900' preserveAspectRatio='xMidYMid slice'%3E%3Cpath d='M790 -90 C920 65 1040 115 1170 55 S1390 -25 1510 95' fill='none' stroke='%234ABCC3' stroke-width='42' stroke-linecap='round' opacity='.10'/%3E%3Cg fill='none' stroke='%23BFE8EB' stroke-width='2.5' opacity='.24'%3E%3Cpath d='M820 -80 C950 75 1065 125 1190 65 S1400 -10 1515 110'/%3E%3Cpath d='M790 -48 C930 110 1060 165 1205 102 S1410 25 1525 145'/%3E%3Cpath d='M760 -16 C910 145 1055 205 1220 140 S1420 65 1535 180'/%3E%3C/g%3E%3Cpath d='M-100 760 C35 635 155 620 285 720 S475 910 610 1010' fill='none' stroke='%234ABCC3' stroke-width='34' stroke-linecap='round' opacity='.10'/%3E%3Cg fill='none' stroke='%23BFE8EB' stroke-width='2.5' opacity='.24'%3E%3Cpath d='M-110 700 C25 575 150 560 280 660 S470 850 605 950'/%3E%3Cpath d='M-110 735 C25 610 150 595 280 695 S470 885 605 985'/%3E%3Cpath d='M-110 770 C25 645 150 630 280 730 S470 920 605 1020'/%3E%3C/g%3E%3C/svg%3E"),
         radial-gradient(ellipse at 50% 0%, rgba(74,188,195,0.12), transparent 58%);
     background-size: cover, auto;
     background-position: center, center;
     background-repeat: no-repeat;
 }
 
-/* Se retiran los anillos concéntricos de esta sección */
+/* El diseño de curvas sustituye por completo los anillos anteriores */
 .register-section::before,
 .register-section::after {
     content: none !important;
