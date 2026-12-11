@@ -1063,3 +1063,14 @@ button, input {
         bottom: -210px;
     }
 }
+
+
+/* 04: trazos organicos ondulados inspirados en el ejemplo */
+.register-section {
+    background-color: #0B2A66;
+    background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 900' preserveAspectRatio='xMidYMid slice'%3E%3Cg fill='none' stroke='%23BFE8EB' stroke-width='58' stroke-linecap='round' stroke-linejoin='round' opacity='.19'%3E%3Cpath d='M-90 150 C80 10 145 40 230 155 S360 300 470 190 S570 -20 700 55 S850 210 980 140 S1130 5 1250 105 S1380 260 1530 135'/%3E%3Cpath d='M-100 500 C30 380 120 390 205 500 S360 680 475 560 S590 355 720 440 S865 625 995 545 S1150 360 1280 465 S1410 650 1530 540'/%3E%3Cpath d='M-80 850 C55 710 150 730 245 835 S390 1000 510 885 S640 690 770 770 S920 955 1050 875 S1200 690 1330 790 S1450 930 1530 850'/%3E%3C/g%3E%3Cpath d='M-60 300 C100 180 210 210 295 315 S450 470 560 350 S690 150 820 235 S960 420 1090 340 S1240 155 1370 260 S1480 400 1540 330' fill='none' stroke='%234ABCC3' stroke-width='24' stroke-linecap='round' opacity='.12'/%3E%3C/svg%3E"),
+        radial-gradient(ellipse at 50% 0%, rgba(74,188,195,0.14), transparent 60%);
+    background-size: cover, auto;
+    background-position: center, center;
+}
