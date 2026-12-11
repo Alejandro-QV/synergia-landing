@@ -868,7 +868,7 @@ button, input {
 
 .footer-logo {
     display: block;
-    width: clamp(150px, 17vw, 210px);
+    width: clamp(105px, 11vw, 135px);
     max-width: 100%;
     height: auto;
     object-fit: contain;
@@ -876,6 +876,6 @@ button, input {
 
 @media (max-width: 700px) {
     .footer-logo {
-        width: 175px;
+        width: 120px;
     }
 }
