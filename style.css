@@ -886,311 +886,238 @@ button, input {
 }
 
 
-/* DETALLES GRAFICOS: LINEAS CIRCULARES EN SECCIONES 02, 03 Y 04 */
+/* =========================================================
+   DECORACIONES DE FONDO
+   Capa .deco dentro de cada sección: ondas, manchas, anillos,
+   puntos, signos + y burbujas. Solo usa la paleta de Synergia.
+   Los dibujos de ondas, manchas y líneas están en assets/deco/
+   ========================================================= */
+
+.intro,
 .benefits,
 .streak-section,
 .register-section {
     position: relative;
     isolation: isolate;
-    overflow: hidden;
 }
 
-.benefits > *,
-.streak-section > *,
-.register-section > * {
-    position: relative;
-    z-index: 1;
-}
-
-/* 02: anillos turquesa y celestes que entran desde los bordes */
-.benefits::before {
-    content: "";
-    position: absolute;
-    z-index: 0;
-    width: 620px;
-    height: 620px;
-    top: -340px;
-    right: -190px;
-    border-radius: 50%;
-    pointer-events: none;
-    background: repeating-radial-gradient(
-        circle,
-        transparent 0 24px,
-        rgba(74,188,195,0.22) 25px 26px,
-        transparent 27px 43px
-    );
-    opacity: .8;
-}
-
-.benefits::after {
-    content: "";
-    position: absolute;
-    z-index: 0;
-    width: 420px;
-    height: 420px;
-    bottom: -290px;
-    left: -170px;
-    border-radius: 50%;
-    pointer-events: none;
-    background: repeating-radial-gradient(
-        circle,
-        transparent 0 22px,
-        rgba(227,240,251,0.15) 23px 24px,
-        transparent 25px 39px
-    );
-}
-
-/* 03: ondas circulares detrás del bloque de racha */
-.streak-section::before {
-    content: "";
-    position: absolute;
-    z-index: 0;
-    width: 650px;
-    height: 650px;
-    left: -390px;
-    bottom: -430px;
-    border-radius: 50%;
-    pointer-events: none;
-    background: repeating-radial-gradient(
-        circle,
-        transparent 0 27px,
-        rgba(74,188,195,0.20) 28px 29px,
-        transparent 30px 47px
-    );
-}
-
-.streak-visual {
-    position: relative;
-    overflow: hidden;
-}
-
-.streak-visual::before {
-    content: "";
-    position: absolute;
-    width: 390px;
-    height: 390px;
-    top: -215px;
-    right: -165px;
-    border-radius: 50%;
-    pointer-events: none;
-    background: repeating-radial-gradient(
-        circle,
-        transparent 0 19px,
-        rgba(227,240,251,0.14) 20px 21px,
-        transparent 22px 34px
-    );
-}
-
-.streak-circle,
-.streak-caption {
-    position: relative;
-    z-index: 1;
-}
-
-/* 04: curvas circulares visibles que enmarcan el registro */
-.register-section::before {
-    content: "";
-    position: absolute;
-    z-index: 0;
-    width: 820px;
-    height: 820px;
-    top: -300px;
-    left: -300px;
-    border-radius: 50%;
-    pointer-events: none;
-    background: repeating-radial-gradient(
-        circle,
-        transparent 0 27px,
-        rgba(74,188,195,0.34) 28px 30px,
-        transparent 31px 48px
-    );
-    opacity: .95;
-}
-
-.register-section::after {
-    content: "";
-    position: absolute;
-    z-index: 0;
-    width: 780px;
-    height: 780px;
-    right: -285px;
-    bottom: -320px;
-    border-radius: 50%;
-    pointer-events: none;
-    background: repeating-radial-gradient(
-        circle,
-        transparent 0 25px,
-        rgba(252,191,10,0.25) 26px 28px,
-        transparent 29px 46px
-    );
-    opacity: .95;
-}
-
-@media (max-width: 700px) {
-    .benefits::before {
-        width: 430px;
-        height: 430px;
-        top: -250px;
-        right: -280px;
-        opacity: .65;
-    }
-
-    .benefits::after {
-        width: 320px;
-        height: 320px;
-        bottom: -230px;
-        left: -230px;
-    }
-
-    .streak-section::before {
-        width: 430px;
-        height: 430px;
-        left: -300px;
-        bottom: -280px;
-    }
-
-    .register-section::before {
-        width: 520px;
-        height: 520px;
-        top: -190px;
-        left: -300px;
-    }
-
-    .register-section::after {
-        width: 500px;
-        height: 500px;
-        right: -310px;
-        bottom: -210px;
-    }
-}
-
-
-/* 04: trazos organicos ondulados inspirados en el ejemplo */
-.register-section {
-    background-color: #0B2A66;
-    background-image:
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 900' preserveAspectRatio='xMidYMid slice'%3E%3Cg fill='none' stroke='%23BFE8EB' stroke-width='58' stroke-linecap='round' stroke-linejoin='round' opacity='.19'%3E%3Cpath d='M-90 150 C80 10 145 40 230 155 S360 300 470 190 S570 -20 700 55 S850 210 980 140 S1130 5 1250 105 S1380 260 1530 135'/%3E%3Cpath d='M-100 500 C30 380 120 390 205 500 S360 680 475 560 S590 355 720 440 S865 625 995 545 S1150 360 1280 465 S1410 650 1530 540'/%3E%3Cpath d='M-80 850 C55 710 150 730 245 835 S390 1000 510 885 S640 690 770 770 S920 955 1050 875 S1200 690 1330 790 S1450 930 1530 850'/%3E%3C/g%3E%3Cpath d='M-60 300 C100 180 210 210 295 315 S450 470 560 350 S690 150 820 235 S960 420 1090 340 S1240 155 1370 260 S1480 400 1540 330' fill='none' stroke='%234ABCC3' stroke-width='24' stroke-linecap='round' opacity='.12'/%3E%3C/svg%3E"),
-        radial-gradient(ellipse at 50% 0%, rgba(74,188,195,0.14), transparent 60%);
-    background-size: cover, auto;
-    background-position: center, center;
-}
-
-
-
-
-/* 04: curvas continuas, sin extremos sueltos dentro del fondo */
-.register-section {
-    background-color: #0B2A66;
-    background-image:
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 900' preserveAspectRatio='xMidYMid slice'%3E%3Cpath d='M790 -90 C920 65 1040 115 1170 55 S1390 -25 1510 95' fill='none' stroke='%234ABCC3' stroke-width='42' stroke-linecap='round' opacity='.10'/%3E%3Cg fill='none' stroke='%23BFE8EB' stroke-width='2.5' opacity='.24'%3E%3Cpath d='M820 -80 C950 75 1065 125 1190 65 S1400 -10 1515 110'/%3E%3Cpath d='M790 -48 C930 110 1060 165 1205 102 S1410 25 1525 145'/%3E%3Cpath d='M760 -16 C910 145 1055 205 1220 140 S1420 65 1535 180'/%3E%3C/g%3E%3Cpath d='M-100 760 C35 635 155 620 285 720 S475 910 610 1010' fill='none' stroke='%234ABCC3' stroke-width='34' stroke-linecap='round' opacity='.10'/%3E%3Cg fill='none' stroke='%23BFE8EB' stroke-width='2.5' opacity='.24'%3E%3Cpath d='M-110 700 C25 575 150 560 280 660 S470 850 605 950'/%3E%3Cpath d='M-110 735 C25 610 150 595 280 695 S470 885 605 985'/%3E%3Cpath d='M-110 770 C25 645 150 630 280 730 S470 920 605 1020'/%3E%3C/g%3E%3C/svg%3E"),
-        radial-gradient(ellipse at 50% 0%, rgba(74,188,195,0.12), transparent 58%);
-    background-size: cover, auto;
-    background-position: center, center;
-    background-repeat: no-repeat;
-}
-
-/* El diseño de curvas sustituye por completo los anillos anteriores */
-.register-section::before,
-.register-section::after {
-    content: none !important;
-}
-
-@media (max-width: 700px) {
-    .register-section {
-        background-size: auto 100%, auto;
-        background-position: 58% top, center;
-    }
-}
-
-
-/* DECORACION FINAL 02, 03 Y 04: TRAZOS CONTINUOS EN ZONAS LIBRES */
 .benefits,
 .streak-section,
 .register-section {
-    position: relative;
-    isolation: isolate;
     overflow: hidden;
 }
 
-.benefits > *,
-.streak-section > *,
-.register-section > * {
+/* El contenido siempre queda por encima de las decoraciones */
+.intro > :not(.deco),
+.benefits > :not(.deco),
+.streak-section > :not(.deco),
+.register-section > :not(.deco) {
     position: relative;
     z-index: 2;
 }
 
-/* 02: dos recorridos amplios en las esquinas, fuera de las tarjetas */
-.benefits::before {
-    content: "";
+/* Espacio extra abajo para que la onda no pise el texto */
+.intro.section,
+.benefits.section {
+    padding-bottom: 160px;
+}
+
+.deco {
     position: absolute;
-    z-index: 0;
-    pointer-events: none;
     inset: 0;
-    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 650' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='%234ABCC3' stroke-width='2.5' opacity='.22' stroke-linecap='round'%3E%3Cpath d='M1050 -35 C1120 45 1190 65 1260 30 S1390 -10 1480 70'/%3E%3Cpath d='M1030 -5 C1110 75 1190 100 1275 60 S1400 20 1490 100'/%3E%3Cpath d='M-60 570 C40 500 105 500 175 555 S285 665 390 625'/%3E%3Cpath d='M-60 600 C40 530 105 530 175 585 S285 695 390 655'/%3E%3C/g%3E%3C/svg%3E") center / 100% 100% no-repeat;
-}
-
-/* 03: curvas laterales que enmarcan el bloque sin pasar por texto ni contador */
-.streak-section::before {
-    content: "";
-    position: absolute;
     z-index: 0;
+    overflow: hidden;
     pointer-events: none;
-    inset: 0;
-    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 650' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='%234ABCC3' stroke-width='2.5' opacity='.22' stroke-linecap='round'%3E%3Cpath d='M-80 90 C20 10 115 15 180 95 S285 190 360 130'/%3E%3Cpath d='M-80 125 C20 45 115 50 180 130 S285 225 360 165'/%3E%3Cpath d='M1080 610 C1180 520 1260 510 1330 565 S1430 655 1510 590'/%3E%3Cpath d='M1080 575 C1180 485 1260 475 1330 530 S1430 620 1510 555'/%3E%3C/g%3E%3C/svg%3E") center / 100% 100% no-repeat;
 }
 
-/* Se elimina el motivo circular interno de la tarjeta de racha */
-.streak-visual::before {
-    content: none !important;
+/* La sección 01 es angosta; su capa ocupa todo el ancho de la pantalla */
+.deco--bleed {
+    inset: 0 auto 0 50%;
+    width: 100vw;
+    transform: translateX(-50%);
 }
 
-/* 04: dos curvas laterales; el eje central del formulario queda limpio */
-.register-section {
-    background-color: #0B2A66;
-    background-image:
-        radial-gradient(ellipse at 50% 0%, rgba(74,188,195,0.12), transparent 58%);
-}
-
-.register-section::before,
-.register-section::after {
-    content: "";
+.deco > span {
     position: absolute;
-    z-index: 0;
-    pointer-events: none;
-    width: 34%;
-    height: 100%;
-    top: 0;
-    background-repeat: no-repeat;
-    background-size: 100% 100%;
+    display: block;
 }
 
-.register-section::before {
+/* ---------- Piezas reutilizables ---------- */
+
+.d-wave {
     left: 0;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 900' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='%23BFE8EB' stroke-width='3' opacity='.20' stroke-linecap='round'%3E%3Cpath d='M-80 -30 C80 90 100 190 30 290 S-30 490 90 580 S180 760 70 930'/%3E%3Cpath d='M-45 -30 C115 90 135 190 65 290 S5 490 125 580 S215 760 105 930'/%3E%3Cpath d='M-10 -30 C150 90 170 190 100 290 S40 490 160 580 S250 760 140 930'/%3E%3C/g%3E%3C/svg%3E");
+    bottom: -1px;
+    width: 100%;
+    height: clamp(80px, 9vw, 130px);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
 }
 
-.register-section::after {
-    right: 0;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 900' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='%234ABCC3' stroke-width='3' opacity='.20' stroke-linecap='round'%3E%3Cpath d='M580 -30 C420 90 400 190 470 290 S530 490 410 580 S320 760 430 930'/%3E%3Cpath d='M545 -30 C385 90 365 190 435 290 S495 490 375 580 S285 760 395 930'/%3E%3Cpath d='M510 -30 C350 90 330 190 400 290 S460 490 340 580 S250 760 360 930'/%3E%3C/g%3E%3C/svg%3E");
+.d-wave--blue  { background-image: url("./assets/deco/wave-blue.svg"); }
+.d-wave--night { background-image: url("./assets/deco/wave-night.svg"); transform: scaleX(-1); }
+
+.d-blob {
+    background: url("./assets/deco/blob-turquoise.svg") center / contain no-repeat;
 }
+
+.d-lines {
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.d-ring {
+    border: 2px solid var(--ring, rgba(74,188,195,0.38));
+    border-radius: 50%;
+}
+
+.d-dots {
+    --dot: rgba(74,188,195,0.6);
+    background-image: radial-gradient(circle, var(--dot) 0 2px, transparent 2.6px);
+    background-size: 18px 18px;
+    -webkit-mask-image: radial-gradient(circle, #000 25%, transparent 72%);
+            mask-image: radial-gradient(circle, #000 25%, transparent 72%);
+}
+
+.d-plus {
+    --plus: rgba(227,240,251,0.55);
+    width: 20px;
+    height: 20px;
+    background:
+        linear-gradient(var(--plus), var(--plus)) center / 100% 2px no-repeat,
+        linear-gradient(var(--plus), var(--plus)) center / 2px 100% no-repeat;
+}
+
+.d-orb {
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 28%,
+        rgba(255,255,255,0.95) 0 7%,
+        rgba(227,240,251,0.55) 8% 24%,
+        rgba(74,188,195,0.40) 62%,
+        rgba(74,188,195,0.08) 100%);
+    box-shadow: 0 0 34px rgba(74,188,195,0.22);
+}
+
+.d-orb.yellow {
+    background: radial-gradient(circle at 30% 28%,
+        #FFF3CC 0 10%,
+        #FCBF0A 48%,
+        rgba(252,191,10,0.55) 100%);
+    box-shadow: 0 0 28px rgba(252,191,10,0.28);
+}
+
+/* ---------- 01 · ¿Qué es Synergia? ---------- */
+
+.intro .d-blob.a     { width: min(34vw, 500px); aspect-ratio: 1; left: -10%; top: 4%; opacity: .30; transform: rotate(-18deg); }
+.intro .d-dots.a     { width: 190px; height: 190px; right: 6%; top: 70px; }
+.intro .d-ring.a     { --ring: rgba(252,191,10,0.65); width: 58px; height: 58px; left: 12%; top: 58%; }
+.intro .d-ring.b     { width: 130px; height: 130px; right: 7%; top: 54%; }
+.intro .d-orb.a      { width: 30px; height: 30px; right: 17%; top: 33%; }
+.intro .d-orb.b      { width: 16px; height: 16px; left: 9%; top: 34%; }
+.intro .d-plus.a     { left: 18%; top: 20%; }
+.intro .d-plus.b     { --plus: rgba(252,191,10,0.75); right: 13%; top: 74%; }
+
+/* ---------- 02 · Pilares ---------- */
+
+.benefits .d-blob.a  { width: 520px; aspect-ratio: 1; right: -9%; bottom: 8%; opacity: .26; transform: rotate(35deg); }
+.benefits .d-ring.a  { width: 420px; height: 420px; right: -110px; top: -190px; --ring: rgba(74,188,195,0.28); }
+.benefits .d-ring.b  { width: 290px; height: 290px; right: -45px;  top: -125px; --ring: rgba(74,188,195,0.34); }
+.benefits .d-ring.c  { --ring: rgba(252,191,10,0.65); width: 44px; height: 44px; left: 3%; top: 38%; }
+.benefits .d-dots.a  { width: 150px; height: 150px; left: -20px; bottom: 150px; }
+.benefits .d-orb.a   { width: 26px; height: 26px; right: 5%; top: 62%; }
+.benefits .d-plus.a  { --plus: rgba(252,191,10,0.75); right: 22%; top: 70px; }
+.benefits .d-plus.b  { left: 5%; top: 62px; }
+
+/* ---------- 03 · Progreso y racha ---------- */
+
+.streak-section .d-blob.a  { width: 640px; aspect-ratio: 1; right: -6%; top: 50%; opacity: .30; transform: translateY(-50%) rotate(-12deg); }
+.streak-section .d-lines.a { background-image: url("./assets/deco/lines-sky.svg"); left: 0; bottom: -10px; width: 100%; height: 190px; opacity: .55; }
+.streak-section .d-ring.a  { width: 190px; height: 190px; left: -70px; bottom: -80px; }
+.streak-section .d-ring.b  { --ring: rgba(252,191,10,0.65); width: 40px; height: 40px; left: 47%; top: 62px; }
+.streak-section .d-dots.a  { width: 150px; height: 150px; left: -30px; top: -40px; }
+.streak-section .d-orb.a   { width: 58px; height: 58px; right: 3%; top: 56px; }
+.streak-section .d-orb.b   { width: 30px; height: 30px; left: 48%; bottom: 70px; }
+.streak-section .d-plus.a  { --plus: rgba(252,191,10,0.75); left: 41%; bottom: 120px; }
+.streak-section .d-plus.b  { right: 12%; bottom: 56px; }
+
+/* ---------- 04 · Registro ---------- */
+
+.register-section {
+    background:
+        radial-gradient(ellipse 55% 42% at 50% 38%, rgba(74,188,195,0.13), transparent 72%),
+        #0B2A66;
+}
+
+
+.register-section .d-blob.a  { width: 460px; aspect-ratio: 1; left: -11%; top: 8%; opacity: .26; transform: rotate(20deg); }
+.register-section .d-blob.b  { width: 420px; aspect-ratio: 1; right: -10%; bottom: 6%; opacity: .22; transform: rotate(-40deg); }
+.register-section .d-lines.a { background-image: url("./assets/deco/lines-turquoise.svg"); left: -4%; bottom: 7%; width: 32%; height: 360px; opacity: .75; }
+.register-section .d-lines.b { background-image: url("./assets/deco/lines-yellow.svg"); right: -4%; top: 6%; width: 32%; height: 360px; opacity: .6; transform: scaleX(-1); }
+.register-section .d-ring.a  { --ring: rgba(252,191,10,0.65); width: 84px; height: 84px; left: 9%; top: 24%; }
+.register-section .d-ring.b  { width: 56px; height: 56px; right: 11%; top: 64%; }
+.register-section .d-dots.a  { width: 150px; height: 150px; right: 3%; top: 44%; }
+.register-section .d-dots.b  { width: 150px; height: 150px; left: 3%; top: 46%; }
+.register-section .d-orb.a   { width: 38px; height: 38px; left: 17%; bottom: 22%; }
+.register-section .d-orb.b   { width: 18px; height: 18px; right: 17%; top: 30%; }
+.register-section .d-plus.a  { left: 20%; top: 16%; }
+.register-section .d-plus.b  { --plus: rgba(252,191,10,0.75); right: 20%; bottom: 14%; }
+
+/* ---------- Móvil: menos piezas, más suaves y pegadas a los bordes ---------- */
 
 @media (max-width: 900px) {
-    .register-section::before,
-    .register-section::after {
-        width: 20%;
-        opacity: .65;
-    }
+    .intro .d-blob.a,
+    .benefits .d-blob.a,
+    .streak-section .d-blob.a,
+    .register-section .d-blob { opacity: .2; }
+
+    .register-section .d-lines { width: 42%; }
 }
 
 @media (max-width: 700px) {
-    .benefits::before,
-    .streak-section::before {
-        opacity: .65;
-    }
+    .intro.section,
+    .benefits.section { padding-bottom: 130px; }
 
-    .register-section::before,
-    .register-section::after {
-        width: 12%;
-        opacity: .45;
-    }
+    .d-wave { height: 70px; }
+
+    .deco > span:not(.d-wave) { opacity: .75; }
+
+    .intro .d-dots.a,
+    .intro .d-ring.b,
+    .intro .d-orb.b,
+    .intro .d-plus.a,
+    .benefits .d-ring.c,
+    .benefits .d-dots.a,
+    .benefits .d-orb.a,
+    .benefits .d-plus.a,
+    .streak-section .d-dots.a,
+    .streak-section .d-ring.b,
+    .streak-section .d-plus,
+    .register-section .d-dots,
+    .register-section .d-orb.b,
+    .register-section .d-plus.a { display: none; }
+
+    .intro .d-blob.a { width: 280px; left: -28%; top: 0; }
+    .intro .d-ring.a { width: 34px; height: 34px; left: 8%; top: auto; bottom: 84px; }
+    .intro .d-orb.a  { right: 7%; top: 18px; }
+    .intro .d-plus.b { right: 10%; top: auto; bottom: 96px; }
+
+    .benefits .d-ring.a { width: 280px; height: 280px; right: -120px; top: -130px; }
+    .benefits .d-ring.b { width: 190px; height: 190px; right: -75px;  top: -85px; }
+    .benefits .d-blob.a { width: 320px; right: -30%; bottom: 10%; }
+    .benefits .d-plus.b { left: auto; right: 12%; top: 48px; }
+
+    .streak-section .d-blob.a { width: 420px; right: -30%; top: 72%; }
+    .streak-section .d-lines.a { height: 120px; opacity: .4; }
+    .streak-section .d-ring.a { width: 140px; height: 140px; left: -60px; bottom: -50px; }
+    .streak-section .d-orb.a { width: 40px; height: 40px; right: 6%; top: 24px; }
+    .streak-section .d-orb.b { left: 8%; bottom: 40px; }
+
+    .register-section .d-blob.a { width: 300px; left: -34%; top: 2%; }
+    .register-section .d-blob.b { width: 280px; right: -30%; bottom: 3%; }
+    .register-section .d-lines { width: 48%; height: 220px; opacity: .45; }
+    .register-section .d-lines.a { left: -16%; bottom: 3%; }
+    .register-section .d-lines.b { right: -16%; top: 2%; }
+    .register-section .d-ring.a { width: 56px; height: 56px; left: 5%; top: 7%; }
+    .register-section .d-ring.b { right: 6%; top: auto; bottom: 8%; }
+    .register-section .d-orb.a { left: 7%; bottom: 5%; width: 28px; height: 28px; }
+    .register-section .d-plus.b { right: 12%; bottom: 3%; }
 }
