@@ -884,3 +884,180 @@ button, input {
         width: 120px;
     }
 }
+
+
+/* DETALLES GRAFICOS: LINEAS CIRCULARES EN SECCIONES 02, 03 Y 04 */
+.benefits,
+.streak-section,
+.register-section {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+.benefits > *,
+.streak-section > *,
+.register-section > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* 02: anillos turquesa y celestes que entran desde los bordes */
+.benefits::before {
+    content: "";
+    position: absolute;
+    z-index: 0;
+    width: 620px;
+    height: 620px;
+    top: -340px;
+    right: -190px;
+    border-radius: 50%;
+    pointer-events: none;
+    background: repeating-radial-gradient(
+        circle,
+        transparent 0 24px,
+        rgba(74,188,195,0.22) 25px 26px,
+        transparent 27px 43px
+    );
+    opacity: .8;
+}
+
+.benefits::after {
+    content: "";
+    position: absolute;
+    z-index: 0;
+    width: 420px;
+    height: 420px;
+    bottom: -290px;
+    left: -170px;
+    border-radius: 50%;
+    pointer-events: none;
+    background: repeating-radial-gradient(
+        circle,
+        transparent 0 22px,
+        rgba(227,240,251,0.15) 23px 24px,
+        transparent 25px 39px
+    );
+}
+
+/* 03: ondas circulares detrás del bloque de racha */
+.streak-section::before {
+    content: "";
+    position: absolute;
+    z-index: 0;
+    width: 650px;
+    height: 650px;
+    left: -390px;
+    bottom: -430px;
+    border-radius: 50%;
+    pointer-events: none;
+    background: repeating-radial-gradient(
+        circle,
+        transparent 0 27px,
+        rgba(74,188,195,0.20) 28px 29px,
+        transparent 30px 47px
+    );
+}
+
+.streak-visual {
+    position: relative;
+    overflow: hidden;
+}
+
+.streak-visual::before {
+    content: "";
+    position: absolute;
+    width: 390px;
+    height: 390px;
+    top: -215px;
+    right: -165px;
+    border-radius: 50%;
+    pointer-events: none;
+    background: repeating-radial-gradient(
+        circle,
+        transparent 0 19px,
+        rgba(227,240,251,0.14) 20px 21px,
+        transparent 22px 34px
+    );
+}
+
+.streak-circle,
+.streak-caption {
+    position: relative;
+    z-index: 1;
+}
+
+/* 04: anillos amplios en las esquinas, sin interferir con el formulario */
+.register-section::before {
+    content: "";
+    position: absolute;
+    z-index: 0;
+    width: 700px;
+    height: 700px;
+    top: -440px;
+    left: -390px;
+    border-radius: 50%;
+    pointer-events: none;
+    background: repeating-radial-gradient(
+        circle,
+        transparent 0 25px,
+        rgba(74,188,195,0.19) 26px 27px,
+        transparent 28px 44px
+    );
+}
+
+.register-section::after {
+    content: "";
+    position: absolute;
+    z-index: 0;
+    width: 650px;
+    height: 650px;
+    right: -390px;
+    bottom: -440px;
+    border-radius: 50%;
+    pointer-events: none;
+    background: repeating-radial-gradient(
+        circle,
+        transparent 0 24px,
+        rgba(252,191,10,0.14) 25px 26px,
+        transparent 27px 43px
+    );
+}
+
+@media (max-width: 700px) {
+    .benefits::before {
+        width: 430px;
+        height: 430px;
+        top: -250px;
+        right: -280px;
+        opacity: .65;
+    }
+
+    .benefits::after {
+        width: 320px;
+        height: 320px;
+        bottom: -230px;
+        left: -230px;
+    }
+
+    .streak-section::before {
+        width: 430px;
+        height: 430px;
+        left: -300px;
+        bottom: -280px;
+    }
+
+    .register-section::before {
+        width: 440px;
+        height: 440px;
+        top: -300px;
+        left: -300px;
+    }
+
+    .register-section::after {
+        width: 420px;
+        height: 420px;
+        right: -300px;
+        bottom: -300px;
+    }
+}
